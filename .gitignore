@@ -1,0 +1,26 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+*.bin
+target/
+rust_engine/target/
+artifacts/
+build_artifacts/
+release/
+__pycache__/
+*.pyc
+docs/superpowers/
+.superpowers/
+
+# Keystores & Signing Keys
+keystore/*.keystore
+keystore/*.jks
+*.keystore
+*.jks

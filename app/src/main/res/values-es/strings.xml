@@ -1,0 +1,836 @@
+<resources>
+    <string name="app_name">Onyx Fetch</string>
+
+    <!-- Toolbar & Search -->
+    <string name="search">Buscar</string>
+    <string name="search_or_type_url">Buscar o escribir URL</string>
+    <string name="clear_search">Borrar búsqueda</string>
+    <string name="voice_search">Búsqueda por voz</string>
+    <string name="home">Inicio</string>
+    <string name="switch_search_engine">Cambiar motor de búsqueda</string>
+    <string name="tabs">Pestañas</string>
+    <string name="menu">Menú</string>
+
+    <!-- Homepage -->
+    <string name="tagline_fast_and_private">Rápido y Privado</string>
+    <string name="shortcuts">Atajos</string>
+    <string name="incognito">Incógnito</string>
+    <string name="history">Historial</string>
+    <string name="downloads">Descargas</string>
+    <string name="download">Descargar</string>
+    <string name="bookmarks">Marcadores</string>
+    <string name="share">Compartir</string>
+    <string name="copy">Copiar</string>
+    <string name="edit">Editar</string>
+    <string name="link_copied">Enlace copiado al portapapeles</string>
+
+    <!-- Tab Switcher -->
+    <string name="normal_tabs">Normal</string>
+    <string name="incognito_tabs">Incógnito</string>
+    <string name="new_tab">Nueva pestaña</string>
+    <string name="new_incognito_tab">Nueva pestaña de incógnito</string>
+    <string name="close_all_tabs">Cerrar todas las pestañas</string>
+    <string name="close_tab">Cerrar pestaña</string>
+    <string name="close_other_tabs">Cerrar otras pestañas</string>
+    <string name="duplicate_tab">Duplicar pestaña</string>
+    <string name="other_tabs_closed">Otras pestañas cerradas</string>
+    <string name="delete_browsing_history">Eliminar historial de navegación</string>
+    <string name="confirm_clear_history">¿Borrar todo el historial de navegación?</string>
+    <string name="confirm_close_all_tabs">¿Cerrar todas las pestañas abiertas?</string>
+    <string name="close_all_tabs_title">¿Cerrar todas las pestañas?</string>
+    <string name="close_all_incognito_tabs_title">¿Cerrar todas las pestañas de incógnito?</string>
+    <string name="close_all_tabs_desc">¿Estás seguro de que deseas cerrar todas las %1$d pestañas abiertas? Los datos de formularios no guardados y páginas activas se cerrarán.</string>
+    <string name="close_all_incognito_tabs_desc">¿Estás seguro de que deseas cerrar las %1$d pestañas de incógnito? Se borrará tu sesión de navegación privada.</string>
+    <string name="close_single_tab_desc">¿Estás seguro de que deseas cerrar esta pestaña?</string>
+    <string name="tabs_to_be_closed_count">Se cerrarán %1$d pestañas</string>
+    <string name="single_tab_to_be_closed_count">Se cerrará 1 pestaña</string>
+    <string name="close_all_action">Cerrar todas</string>
+    <string name="no_tabs_to_close">No hay pestañas abiertas para cerrar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="clear">Borrar</string>
+    <string name="close">Cerrar</string>
+
+    <!-- Menu -->
+    <string name="set_as_default_browser">Establecer como navegador predeterminado</string>
+    <string name="set_default_desc">Navega más rápido con bloqueo nativo de anuncios</string>
+    <string name="desktop_site">Sitio para computadora</string>
+    <string name="find_in_page">Buscar en la página</string>
+    <string name="add_bookmark">Añadir a marcadores</string>
+    <string name="bookmark_added">Página añadida a marcadores</string>
+    <string name="bookmark_removed">Marcador eliminado</string>
+    <string name="settings">Ajustes</string>
+
+    <!-- Settings -->
+    <string name="pref_category_search">Motor de búsqueda</string>
+    <string name="pref_category_appearance">Apariencia</string>
+    <string name="pref_category_adblock">Configuración de bloqueo de anuncios</string>
+    <string name="pref_category_download">Configuración de descargas</string>
+    <string name="pref_category_media">Multimedia y reproducción</string>
+    <string name="background_play">Reproducción en segundo plano</string>
+    <string name="background_play_desc">Mantén el audio y video reproduciéndose en segundo plano o con la pantalla apagada</string>
+    <string name="picture_in_picture">Imagen en imagen (PiP)</string>
+    <string name="picture_in_picture_desc">Muestra automáticamente el video en una ventana flotante sobre otras aplicaciones</string>
+    <string name="display_over_apps">Mostrar sobre otras aplicaciones</string>
+    <string name="display_over_apps_desc">Permisos para ventana flotante del sistema e Imagen en imagen</string>
+
+    <string name="theme_title">Tema</string>
+    <string name="theme_subtitle">Elige cómo se ve Onyx Fetch</string>
+    <string name="theme_system">Predeterminado del sistema</string>
+    <string name="theme_system_desc">Sigue la configuración de modo oscuro de tu dispositivo</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="theme_dark_desc">Modo Google Oscuro para poca luz</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_light_desc">Pantalla brillante y clara para el día</string>
+    <string name="address_bar_customization">Personalizar barra de direcciones</string>
+    <string name="address_bar_customization_desc">Botones, acciones y controles de la barra de herramientas</string>
+    <string name="address_bar_position_category">Posición de la barra de direcciones</string>
+    <string name="address_bar_position_top">Arriba</string>
+    <string name="address_bar_position_bottom">Abajo</string>
+    <string name="toolbar_buttons_category">BOTONES DE LA BARRA DE HERRAMIENTAS</string>
+    <string name="toolbar_behavior_category">COMPORTAMIENTO DE LA BARRA DE HERRAMIENTAS</string>
+    <string name="replace_home_with_refresh">Reemplazar Inicio por Recargar</string>
+    <string name="replace_home_with_refresh_desc">Muestra un botón de recargar en lugar del botón de inicio en la barra de direcciones</string>
+    <string name="refresh">Recargar</string>
+
+    <!-- Accent Color Options -->
+    <string name="accent_color_title">Color de acento</string>
+    <string name="accent_color_subtitle">Resaltados, pestañas activas, botones y distintivos</string>
+    <string name="accent_crimson">Carmesí</string>
+    <string name="accent_orange">Naranja</string>
+    <string name="accent_blue">Azul</string>
+    <string name="accent_green">Verde</string>
+    <string name="accent_violet">Violeta</string>
+    <string name="accent_amber">Ámbar</string>
+    <string name="accent_pink">Rosa</string>
+    <string name="accent_cyan">Cian</string>
+    <string name="accent_slate">Pizarra</string>
+    <string name="accent_custom">Personalizado</string>
+    <string name="accent_custom_hex">Código hexadecimal personalizado</string>
+    <string name="accent_hex_hint">ej. 2F80ED</string>
+    <string name="accent_apply">Aplicar</string>
+    <string name="accent_invalid_hex">Código hexadecimal de 6 dígitos no válido</string>
+    <string name="done">Listo</string>
+
+    <string name="adblock_master_toggle">Activar bloqueo de anuncios y rastreadores</string>
+    <string name="adblock_master_desc">Bloquea anuncios, rastreadores maliciosos y scripts no deseados</string>
+    <string name="cosmetic_filtering_toggle">Ocultación cosmética de elementos</string>
+    <string name="cosmetic_filtering_desc">Inyecta CSS para ocultar espacios vacíos dejados por los anuncios</string>
+    <string name="blocked_requests_counter">Solicitudes bloqueadas: %d</string>
+    <string name="update_filters">Actualizar reglas de filtro</string>
+    <string name="update_filters_desc">Descarga las definiciones más recientes de EasyList y AdGuard</string>
+    <string name="filters_updated_success">¡Reglas de filtro actualizadas con éxito!</string>
+    <string name="filters_update_failed">Error al actualizar reglas de filtro. Comprueba tu conexión.</string>
+
+    <string name="ask_before_download">Preguntar antes de descargar</string>
+    <string name="ask_before_download_desc">Muestra un diálogo para elegir entre el gestor interno o externo</string>
+
+    <!-- Download Prompt Dialog -->
+    <string name="download_prompt_title">Descargar archivo</string>
+    <string name="download_button">Descargar</string>
+    <string name="external_downloader_button">Descargador externo</string>
+    <string name="file_size_unknown">Tamaño desconocido</string>
+
+    <!-- History & Bookmarks -->
+    <string name="history_today">Hoy</string>
+    <string name="history_yesterday">Ayer</string>
+    <string name="history_section_title">Historial</string>
+    <string name="search_history">Buscar en historial…</string>
+    <string name="no_history">Aún no hay historial de navegación</string>
+    <string name="no_bookmarks">Aún no hay marcadores guardados</string>
+    <string name="no_downloads">Aún no hay descargas</string>
+    <string name="clear_browsing_data">Borrar datos de navegación</string>
+    <string name="delete_browsing_data">Eliminar datos de navegación</string>
+    <string name="time_range_last_15_mins">Últimos 15 minutos</string>
+    <string name="time_range_last_hour">Última hora</string>
+    <string name="time_range_last_24_hours">Últimas 24 horas</string>
+    <string name="time_range_last_7_days">Últimos 7 días</string>
+    <string name="time_range_last_4_weeks">Últimas 4 semanas</string>
+    <string name="time_range_all_time">Desde el principio</string>
+    <string name="browsing_history_preview">Historial de navegación: %1$d sitios%2$s</string>
+    <string name="open_tabs_preview">Pestañas abiertas: %1$d pestañas%2$s</string>
+    <string name="cookies_cache_warning">Las cookies, la caché y otros datos de sitios se borrarán para este periodo.</string>
+    <string name="clear_data">Borrar datos</string>
+    <string name="browsing_data_cleared">Datos de navegación borrados</string>
+    <string name="clear_data_tabs">Pestañas abiertas</string>
+    <string name="clear_data_history">Historial de navegación</string>
+    <string name="clear_data_cookies">Cookies y datos de sitios</string>
+    <string name="clear_data_cookies_desc">Cierra sesión en la mayoría de los sitios web</string>
+    <string name="clear_data_cache">Imágenes y archivos en caché</string>
+    <string name="clear_data_cache_desc">Libera espacio de almacenamiento y memoria</string>
+    <string name="clear_on_exit_disabled">Desactivado</string>
+    <string name="clear_on_exit_none_selected">Ninguno seleccionado</string>
+    <string name="clear_on_exit_sheet_title">Borrar datos al salir</string>
+    <string name="clear_on_exit_sheet_desc">Elige qué datos eliminar automáticamente al salir o cerrar el navegador</string>
+    <string name="clear_on_exit_master_label">Activar borrado de datos al salir</string>
+    <string name="clear_on_exit_tabs_desc">Cierra las pestañas abiertas y elimina sus estados guardados</string>
+    <string name="clear_on_exit_history_desc">Elimina todos los registros de los sitios web visitados</string>
+    <string name="clear_on_exit_cookies_desc">Cierra sesión en los sitios web y borra los datos guardados</string>
+    <string name="clear_on_exit_cache_desc">Borra los archivos web en caché y libera almacenamiento local</string>
+
+    <!-- Webpage Menu & Toolset -->
+    <string name="translate_to">Traducir a %s</string>
+    <string name="translate_original">Original</string>
+    <string name="translate_translated">Traducido</string>
+    <string name="translating">Traduciendo…</string>
+    <string name="translation_failed">Error en la traducción</string>
+    <string name="select_translation_language">Seleccionar idioma de traducción</string>
+    <string name="add_to_home_screen">Añadir a la pantalla de inicio</string>
+    <string name="added_to_home_screen">Añadido a la pantalla de inicio</string>
+    <string name="developer_tools">Herramientas de desarrollo</string>
+    <string name="developer_tools_subtitle">Inspeccionar elementos, consola, red</string>
+    <string name="site_protection_title">Protección del sitio</string>
+    <string name="protection_for_site">Protección para %s</string>
+    <string name="protection_active">Protección activa</string>
+    <string name="protection_paused">Protección pausada</string>
+    <string name="disable_adblock_for_this_site">Desactivar bloqueador solo para este sitio</string>
+    <string name="disable_adblock_desc">Permitir anuncios, rastreadores y desbloquear solicitudes en este dominio</string>
+    <string name="site_shield_settings_button">Configuración global del bloqueador</string>
+
+    <!-- Brave-style Shields Panel -->
+    <string name="shields_up">Escudos ACTIVADOS</string>
+    <string name="shields_up_desc">Bloqueando anuncios, rastreadores y otras amenazas</string>
+    <string name="shields_down">Escudos DESACTIVADOS</string>
+    <string name="shields_down_desc">Protección pausada en este sitio</string>
+    <string name="trackers_blocked_label">RASTREADORES Y ANUNCIOS BLOQUEADOS</string>
+    <string name="blocked_all_time">en total</string>
+    <string name="blocked_on_this_page">en esta página</string>
+    <string name="blocking_level_title">Bloqueo de anuncios y rastreadores</string>
+    <string name="blocking_level_desc">Estándar bloquea terceros · Agresivo bloquea todo</string>
+    <string name="blocking_standard">Estándar</string>
+    <string name="blocking_aggressive">Agresivo</string>
+    <string name="fingerprint_protection_title">Protección contra huella digital</string>
+    <string name="fingerprint_protection_desc">Aleatoriza las API del navegador para evitar el rastreo entre sitios</string>
+    <string name="https_upgrade_title">Actualizar conexiones a HTTPS</string>
+    <string name="https_upgrade_desc">Actualiza automáticamente enlaces http:// inseguros a https://</string>
+    <string name="script_blocking_title">Bloquear scripts</string>
+    <string name="script_blocking_desc">Bloquea JavaScript en este sitio (puede alterar las páginas)</string>
+
+    <!-- Page Info & Site Permissions -->
+    <string name="connection_secure">La conexión es segura</string>
+    <string name="connection_secure_desc">Tu información (contraseñas, mensajes o detalles de pago) es privada al enviarse a este sitio.</string>
+    <string name="connection_not_secure">La conexión no es segura</string>
+    <string name="connection_not_secure_desc">No deberías ingresar información confidencial en este sitio porque podría ser interceptada.</string>
+    <string name="site_permissions_header">Permisos</string>
+    <string name="permission_camera">Cámara</string>
+    <string name="permission_microphone">Micrófono</string>
+    <string name="permission_location">Ubicación</string>
+    <string name="permission_allowed">Permitido</string>
+    <string name="permission_blocked">Bloqueado</string>
+    <string name="permission_ask">Preguntar siempre</string>
+    <string name="permission_reset">Restablecer</string>
+    <string name="permission_reset_done">Permisos restablecidos para %s</string>
+    <string name="site_data_header">Cookies y datos de sitios</string>
+    <string name="site_data_desc">Datos almacenados en tu dispositivo</string>
+    <string name="clear_site_data">Borrar datos</string>
+    <string name="clear_site_data_dialog_title">¿Borrar datos para %s?</string>
+    <string name="clear_site_data_dialog_message">Esto cerrará tu sesión y eliminará cookies y almacenamiento local de este sitio.</string>
+    <string name="clear_site_data_done">Cookies y datos borrados para %s</string>
+    <string name="site_settings_title">Configuración del sitio</string>
+    <string name="site_settings_desc">Cámara, micrófono, ubicación y datos almacenados</string>
+    <string name="all_sites_title">Todos los sitios</string>
+    <string name="all_sites_desc">Gestionar permisos y datos en todos los sitios</string>
+    <string name="camera_settings_title">Cámara</string>
+    <string name="mic_settings_title">Micrófono</string>
+    <string name="location_settings_title">Ubicación</string>
+    <string name="ask_before_accessing">Preguntar antes de acceder (recomendado)</string>
+    <string name="blocked_globally">Bloqueado</string>
+    <string name="allowed_sites_header">Permitidos</string>
+    <string name="blocked_sites_header">Bloqueados</string>
+    <string name="no_sites_configured">No hay sitios configurados</string>
+
+    <!-- Settings: new rows -->
+    <string name="pref_blocking_level_title">Nivel de bloqueo</string>
+    <string name="pref_blocking_level_desc">Estándar (terceros) o Agresivo (todos los anuncios)</string>
+    <string name="pref_fingerprint_title">Protección contra huella digital</string>
+    <string name="pref_fingerprint_desc">Aleatoriza Canvas, WebGL y otras API de huella digital</string>
+    <string name="pref_https_upgrade_title">Actualizar a HTTPS</string>
+    <string name="pref_https_upgrade_desc">Actualiza automáticamente conexiones HTTP a HTTPS</string>
+    <string name="find_in_page_hint">Buscar en la página…</string>
+    <string name="no_matches">0/0</string>
+    <string name="matches_count">%1$d/%2$d</string>
+
+    <!-- Homepage Shortcuts -->
+    <string name="add_shortcut">Añadir atajo</string>
+    <string name="edit_shortcut">Editar atajo</string>
+    <string name="delete_shortcut">Eliminar atajo</string>
+    <string name="manage_shortcuts">Gestionar atajos</string>
+    <string name="shortcut_title">Título</string>
+    <string name="shortcut_url">URL</string>
+    <string name="shortcut_title_hint">ej. YouTube</string>
+    <string name="shortcut_url_hint">ej. https://youtube.com</string>
+    <string name="shortcut_added">Atajo añadido</string>
+    <string name="shortcut_updated">Atajo actualizado</string>
+    <string name="shortcut_deleted">Atajo eliminado</string>
+    <string name="save">Guardar</string>
+    <string name="save_this_page">Guardar esta página</string>
+    <string name="save_page_dialog_title">Guardar esta página</string>
+    <string name="save_as_original">Guardar como original</string>
+    <string name="save_as_web_archive">Guardar como archivo web (.mht)</string>
+    <string name="save_as_pdf">Guardar como PDF (.pdf)</string>
+    <string name="print_system_option">Imprimir / Impresión del sistema…</string>
+    <string name="generating_pdf">Generando PDF…</string>
+    <string name="saving_web_archive">Guardando archivo web…</string>
+    <string name="saving_original_page">Guardando página original…</string>
+    <string name="add">Añadir</string>
+    <string name="open_in_new_tab">Abrir en nueva pestaña</string>
+    <string name="drag_to_reorder">Arrastrar para reordenar</string>
+    <string name="shortcut_already_exists">Ya está en los atajos</string>
+    <string name="shortcut_url_empty_error">La URL no puede estar vacía</string>
+    <string name="shortcut_url_invalid_error">URL no válida</string>
+    <string name="suggested">SUGERIDO</string>
+    <string name="add_custom">AÑADIR PERSONALIZADO</string>
+    <string name="my_shortcuts">MIS ATAJOS</string>
+
+    <!-- Onyx Downloader -->
+    <string name="onyx_downloader_title">Descargador Onyx</string>
+    <string name="file_details">Detalles del archivo</string>
+    <string name="website_details">Detalles del sitio web</string>
+    <string name="forwarding_cookies_headers">Cookies de sesión y cabeceras reenviadas</string>
+    <string name="no_external_downloader_found">No se encontró descargador externo</string>
+    <string name="no_external_downloader_message">No se detectó un gestor de descargas externo (1DM, ADM o FDM) en tu dispositivo. Puedes instalar uno desde Play Store o usar el Descargador Onyx.</string>
+    <string name="select_external_downloader">Seleccionar descargador</string>
+    <string name="select_downloader_subtitle">Elige una aplicación para descargar este archivo</string>
+    <string name="get_from_play_store">Abrir Play Store</string>
+    <string name="use_default_downloader">Usar Descargador Onyx</string>
+    <string name="url_copied">URL copiada al portapapeles</string>
+    <string name="back">Atrás</string>
+    <string name="copy_url">Copiar URL</string>
+
+    <!-- Incognito Mode Indicator -->
+    <string name="incognito_mode">Incógnito</string>
+    <string name="incognito_privacy_desc">Las páginas que veas en pestañas de incógnito no se guardarán en tu historial de navegación ni cookies.</string>
+    <string name="search_privately">Buscar o escribir URL</string>
+
+    <!-- Adjust Quick Actions -->
+    <string name="adjust_quick_actions">Ajustar botones de acción</string>
+    <string name="adjust_quick_actions_hint">Arrastra los botones en la página de inicio o usa las flechas a continuación para personalizar su posición.</string>
+    <string name="reset_order">Restablecer predeterminado</string>
+
+    <!-- Shields Activity -->
+    <string name="shields_title">Escudos y Privacidad</string>
+    <string name="section_trackers_ads">Rastreadores y Anuncios</string>
+    <string name="section_connections">Conexiones</string>
+    <string name="section_scripts">Scripts</string>
+    <string name="section_cookies">Cookies</string>
+    <string name="section_fingerprinting">Huella digital</string>
+    <string name="section_content_filtering">Filtrado de contenido</string>
+    <string name="section_element_blocking">Bloqueo de elementos</string>
+    <string name="section_social_media">Redes sociales</string>
+    <string name="section_links">Enlaces</string>
+    <string name="section_secure_dns">DNS seguro</string>
+    <string name="section_privacy">Privacidad</string>
+
+    <!-- AMP Redirect -->
+    <string name="amp_redirect_title">Redirigir automáticamente páginas AMP</string>
+    <string name="amp_redirect_desc">Redirige automáticamente páginas Google AMP al artículo original</string>
+
+    <!-- Tracking URL Redirect -->
+    <string name="tracking_url_redirect_title">Redirigir automáticamente URL de rastreo</string>
+    <string name="tracking_url_redirect_desc">Elimina parámetros UTM, fbclid, gclid y otros rastreadores de las URL</string>
+
+    <!-- HTTPS Upgrade -->
+    <string name="https_mode_title">Actualizar conexiones a HTTPS</string>
+    <string name="https_mode_disabled">Desactivado</string>
+    <string name="https_mode_when_possible">Cuando sea posible (predeterminado)</string>
+    <string name="https_mode_strict">Estricto (bloquear si HTTPS no está disponible)</string>
+
+    <!-- Global Script Blocking -->
+    <string name="block_scripts_title">Bloquear scripts</string>
+    <string name="block_scripts_desc">Bloquea todo JavaScript globalmente (puede alterar la mayoría de sitios)</string>
+
+    <!-- Cookies -->
+    <string name="cookie_blocking_title">Bloqueo de cookies</string>
+    <string name="cookie_allow_all">Permitir todas las cookies</string>
+    <string name="cookie_block_third_party">Bloquear cookies de terceros</string>
+    <string name="cookie_block_all">Bloquear todas las cookies</string>
+    <string name="cookie_autoclear_title">Borrar cookies al cerrar pestaña</string>
+    <string name="cookie_autoclear_desc">Elimina cookies y almacenamiento local al cerrar una pestaña</string>
+
+    <!-- Fingerprinting -->
+    <string name="fingerprint_lang_title">Prevenir rastreo por idioma</string>
+    <string name="fingerprint_lang_desc">Reporta idioma genérico en-US para prevenir rastreo basado en idioma</string>
+
+    <!-- Content Filtering -->
+    <string name="custom_rules_title">Reglas de filtro personalizadas</string>
+    <string name="custom_rules_desc">Añade tus propias reglas Adblock/uBlock (una por línea)</string>
+    <string name="filter_lists_title">Listas de filtros de bloqueo</string>
+    <string name="filter_lists_desc">Elige qué listas de filtros Brave/comunidad activar</string>
+    <string name="custom_rules_hint">ej. ##.ad-banner\n||example.com^</string>
+
+    <!-- Element Blocking -->
+    <string name="element_blocking_private_title">Permitir bloqueo de elementos en ventanas privadas</string>
+    <string name="element_blocking_private_desc">Aplica bloqueo de anuncios y rastreadores en pestañas de incógnito</string>
+
+    <!-- Social Media -->
+    <string name="social_media_blocking_title">Bloqueo de redes sociales</string>
+    <string name="social_media_blocking_desc">Bloquea rastreadores de redes sociales, píxeles y analíticas</string>
+    <string name="allow_google_signin_title">Permitir avisos de inicio de sesión de Google</string>
+    <string name="allow_google_signin_desc">Permite botones de inicio de sesión de Google y avisos One Tap</string>
+    <string name="allow_fb_logins_title">Permitir inicios de sesión y publicaciones de Facebook</string>
+    <string name="allow_fb_logins_desc">Permite contenido de Facebook para inicio de sesión y publicaciones integradas</string>
+    <string name="allow_twitter_embeds_title">Permitir contenido integrado de Twitter</string>
+    <string name="allow_twitter_embeds_desc">Permite tweets y líneas de tiempo integradas de Twitter/X</string>
+    <string name="allow_linkedin_embeds_title">Permitir publicaciones integradas de LinkedIn</string>
+    <string name="allow_linkedin_embeds_desc">Permite publicaciones y perfiles integrados de LinkedIn</string>
+
+    <!-- Links -->
+    <string name="open_links_in_app_title">Permitir abrir enlaces en la aplicación</string>
+    <string name="open_links_in_app_desc">Abre enlaces en aplicaciones nativas cuando estén disponibles (ej. YouTube, Maps)</string>
+
+    <!-- Secure DNS -->
+    <string name="secure_dns_title">Usar DNS seguro</string>
+    <string name="secure_dns_desc">Enruta consultas DNS sobre HTTPS para evitar espionaje</string>
+    <string name="secure_dns_provider_title">Proveedor DNS</string>
+    <string name="dns_provider_cloudflare">Cloudflare (1.1.1.1)</string>
+    <string name="dns_provider_google">Google (8.8.8.8)</string>
+    <string name="dns_provider_nextdns">NextDNS</string>
+    <string name="dns_provider_quad9">Quad9 (9.9.9.9)</string>
+    <string name="dns_provider_adguard">AdGuard DNS</string>
+    <string name="dns_provider_custom">URL personalizada</string>
+
+    <!-- App Banner -->
+    <string name="block_app_banner_title">Bloquear avisos para cambiar a la app</string>
+    <string name="block_app_banner_desc">Oculta banners inteligentes que piden abrir aplicaciones nativas</string>
+    <string name="anti_adblock_detection_title">Falsificación de bloqueador de anuncios</string>
+    <string name="anti_adblock_detection_desc">Falsifica respuestas de anuncios con estado 200 OK para eludir muros anti-adblock</string>
+
+    <!-- DNT -->
+    <string name="dnt_request_title">Enviar solicitud de no rastrear (DNT)</string>
+    <string name="dnt_request_desc">Solicita a los sitios web que no te rastreen (no siempre se respeta)</string>
+
+    <!-- Block Element -->
+    <string name="pref_block_element_title">Bloquear elemento en el menú</string>
+    <string name="pref_block_element_desc">Muestra bloqueador visual de elementos en el menú de la página</string>
+
+    <!-- Filter Lists -->
+    <string name="filter_easylist">EasyList</string>
+    <string name="filter_easyprivacy">EasyPrivacy</string>
+    <string name="filter_ublock_filters">Filtros uBlock</string>
+    <string name="filter_brave_default">Filtros por defecto de Brave</string>
+    <string name="filter_fanboy_annoyance">Lista de molestias Fanboy</string>
+    <string name="filter_adguard_base">Filtro base AdGuard</string>
+    <string name="filter_adguard_mobile">Anuncios móviles AdGuard</string>
+    <string name="filter_peter_lowes">Lista de anuncios y rastreo de Peter Lowe</string>
+    <string name="filter_brave_social">Filtros de redes sociales Brave</string>
+    <string name="filter_cookie_notices">Avisos de consentimiento de cookies</string>
+
+    <!-- Custom Search Engines -->
+    <string name="custom_search_engines">Motores de búsqueda personalizados</string>
+    <string name="add_search_engine">Añadir motor de búsqueda</string>
+    <string name="edit_search_engine">Editar motor de búsqueda</string>
+    <string name="search_engine_name">Nombre del motor de búsqueda</string>
+    <string name="search_engine_keyword">Atajo / Palabra clave</string>
+    <string name="search_engine_url">URL de búsqueda</string>
+    <string name="standard_search_engines">Motores de búsqueda estándar</string>
+
+    <!-- Autofill & Passkeys -->
+    <string name="autofill_and_passwords">Autocompletar y contraseñas</string>
+    <string name="google_password_manager">Administrador de contraseñas de Google</string>
+    <string name="autofill_forms_passwords">Autocompletar formularios y contraseñas</string>
+    <string name="passkey_support">Soporte para Llaves de paso (Passkeys)</string>
+
+    <!-- Content Filters Screen -->
+    <string name="content_filters_title">Filtros de contenido</string>
+    <string name="action_update_filters">Actualizar filtros</string>
+    <string name="search_filters_hint">Buscar filtros…</string>
+    <string name="updating_filters">Actualizando listas de filtros…</string>
+    <string name="filters_updated">Filtros de contenido actualizados con éxito (%1$d reglas activas)</string>
+    <string name="filter_auto_update_title">Actualizar automáticamente listas de filtros</string>
+    <string name="filter_auto_update_desc">Descarga y actualiza listas de filtros automáticamente cada 24 horas</string>
+    <string name="filter_last_updated">Última actualización: %1$s</string>
+    <string name="filter_category_all">Todos</string>
+    <string name="filter_category_core">Principal</string>
+    <string name="filter_category_privacy">Privacidad</string>
+    <string name="filter_category_annoyance">Molestias</string>
+    <string name="filter_category_social">Social</string>
+    <string name="filter_category_regional">Regional</string>
+
+    <!-- Download Manager Picker Sheet -->
+    <string name="download_manager">Gestor de descargas</string>
+    <string name="download_manager_subtitle">Elige cómo se gestionan las descargas</string>
+    <string name="download_ask">Preguntar antes de descargar</string>
+    <string name="download_ask_desc">Muestra un diálogo cada vez para elegir descargador interno o externo</string>
+    <string name="download_internal">Descargador interno</string>
+    <string name="download_internal_desc">Usar siempre el Descargador Onyx integrado</string>
+    <string name="download_external">Gestor de descargas externo</string>
+    <string name="download_external_desc">Enviar siempre las descargas a una aplicación externa (1DM, ADM, FDM…)</string>
+
+    <!-- QR Scanner -->
+    <string name="qr_scan">Escanear código QR</string>
+
+    <!-- About Screen -->
+    <string name="about_title">Acerca de</string>
+    <string name="about_category">Acerca de y Soporte</string>
+    <string name="about_desc">Información de versión, sistema y contacto de desarrollador</string>
+    <string name="about_app_name">Onyx Fetch</string>
+    <string name="about_app_desc">Navegador Web Rápido, Privado y Moderno</string>
+    <string name="about_section_info">Aplicación y Sistema</string>
+    <string name="about_section_support">Soporte y Comunidad</string>
+    <string name="about_app_version">Versión de la app</string>
+    <string name="about_package_name">Nombre del paquete</string>
+    <string name="about_os_version">Sistema Operativo</string>
+    <string name="about_webview_version">Motor WebView</string>
+
+    <!-- In-App Update Checker -->
+    <string name="check_for_updates">Buscar actualizaciones</string>
+    <string name="check_for_updates_desc">Comprobar si hay una nueva versión en GitHub</string>
+    <string name="checking_for_updates">Buscando actualizaciones…</string>
+    <string name="update_available">Actualización disponible</string>
+    <string name="update_available_title">Nueva versión disponible</string>
+    <string name="app_up_to_date">Onyx Fetch está actualizado</string>
+    <string name="app_up_to_date_desc">La versión %1$s es actualmente la más reciente.</string>
+    <string name="downloading_update">Descargando actualización…</string>
+    <string name="download_and_install">Descargar e Instalar</string>
+    <string name="update_download_failed">Error al descargar actualización: %1$s</string>
+    <string name="rate_limit_exceeded">Se alcanzó el límite de solicitudes de GitHub API. Intenta más tarde o visita GitHub directamente.</string>
+    <string name="view_on_github">Ver en GitHub</string>
+    <string name="whats_new">Novedades</string>
+    <string name="no_release_notes">No se proporcionaron notas de la versión.</string>
+    <string name="later">Más tarde</string>
+    <string name="about_subtitle_default">Versión, comprobador de actualizaciones, licencias</string>
+    <string name="update_available_snackbar_msg">Onyx Fetch %1$s está disponible</string>
+    <string name="update_available_subtitle">%1$s está listo para instalar</string>
+    <string name="update_available_about_desc">Actualización disponible (%1$s) • Toca para ver</string>
+
+    <string name="about_contact_dev">Soporte en Telegram</string>
+    <string name="about_contact_dev_desc">Chatear vía Telegram</string>
+    <string name="about_report_bug">Reportar un error</string>
+    <string name="about_report_bug_desc">Abrir una incidencia en GitHub</string>
+    <string name="copied_to_clipboard">%1$s copiado al portapapeles</string>
+
+    <!-- App Shortcuts -->
+    <string name="shortcut_incognito_short">Incógnito</string>
+    <string name="shortcut_incognito_long">Nueva pestaña de incógnito</string>
+    <string name="shortcut_search_short">Buscar</string>
+    <string name="shortcut_search_long">Buscar en la Web</string>
+    <string name="shortcut_qr_short">Escanear QR</string>
+    <string name="shortcut_qr_long">Escanear código QR</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_category">Accesibilidad</string>
+    <string name="scroll_to_top_title">Botón para ir arriba</string>
+    <string name="scroll_to_top_desc">Muestra un botón flotante al desplazarse hacia abajo para ir al inicio al instante</string>
+    <string name="auto_hide_toolbar_title">Ocultar automáticamente barra de direcciones</string>
+    <string name="auto_hide_toolbar_desc">Oculta la barra de herramientas al desplazarse hacia abajo para maximizar la pantalla</string>
+
+    <string name="biometric_incognito_title">Protección biométrica para incógnito</string>
+    <string name="biometric_incognito_desc">Requiere huella dactilar o rostro para ver pestañas privadas</string>
+
+    <!-- Search Widget -->
+    <string name="search_widget_title">Widget de búsqueda</string>
+    <string name="search_widget_desc">Buscar o escribir URL, búsqueda por voz y modo incógnito</string>
+    <string name="add_search_widget">Añadir widget de búsqueda</string>
+    <string name="add_search_widget_desc">Añade una elegante barra de búsqueda a tu pantalla de inicio</string>
+    <string name="search_widget_pinned_success">Widget de búsqueda añadido a la pantalla de inicio</string>
+    <string name="search_widget_pin_failed">No se pudo fijar el widget automáticamente</string>
+    <string name="search_widget_manual_add_guide">Mantén presionado un área vacía en tu pantalla de inicio, toca Widgets y añade la Barra de Búsqueda Onyx.</string>
+
+    <!-- APK Installation & Unknown Sources Permission -->
+    <string name="install_unknown_apps_title">Instalar aplicaciones desconocidas</string>
+    <string name="install_unknown_apps_desc">Por tu seguridad, tu teléfono actualmente no permite instalar aplicaciones desconocidas desde esta fuente. Puedes permitirlo en Ajustes.</string>
+    <string name="install_app_confirm_title">Instalar aplicación</string>
+    <string name="install_app_confirm_desc">¿Deseas instalar %1$s?</string>
+    <string name="install">Instalar</string>
+
+    <!-- Open in App Confirmation Prompt -->
+    <string name="open_in_app_prompt_title">¿Abrir en aplicación externa?</string>
+    <string name="open_in_specific_app_title">¿Abrir en %1$s?</string>
+    <string name="open_in_app_prompt_desc">Este sitio web desea abrir una aplicación externa en tu dispositivo.</string>
+    <string name="stay_in_onyx">Permanecer en Onyx</string>
+    <string name="open_in_app_action">Abrir app</string>
+
+    <!-- Context Menu -->
+    <string name="open_in_incognito_tab">Abrir en pestaña de incógnito</string>
+    <string name="copy_link_address">Copiar dirección de enlace</string>
+    <string name="copy_link_text">Copiar texto de enlace</string>
+    <string name="download_link">Descargar enlace</string>
+    <string name="share_link">Compartir enlace</string>
+    <string name="open_video_new_tab">Abrir video en nueva pestaña</string>
+    <string name="save_video">Guardar video</string>
+    <string name="copy_video_link">Copiar enlace de video</string>
+    <string name="share_video">Compartir video</string>
+
+    <!-- User-Agent Spoofer Manager -->
+    <string name="ua_spoofer_title">Gestor de falsificación de User-Agent</string>
+    <string name="ua_spoofer_desc">Falsifica la identidad del navegador o escribe un User-Agent personalizado</string>
+    <string name="custom_user_agent">User-Agent personalizado</string>
+    <string name="custom_ua_desc">Escribe o pega cualquier cadena de User-Agent personalizada para enviar a los servidores web:</string>
+    <string name="apply_custom_ua">Aplicar personalizado</string>
+
+    <!-- General Actions -->
+    <string name="delete">Eliminar</string>
+    <string name="update">Actualizar</string>
+    <string name="paste_clipboard">Pegar</string>
+    <string name="link_you_copied">Enlace que copiaste</string>
+    <string name="text_you_copied">Texto que copiaste</string>
+    <string name="tap_to_search_copied">Toca para buscar o visitar</string>
+    <string name="reveal_copied_content">Revelar contenido copiado</string>
+    <string name="copy_link">Copiar enlace</string>
+    <string name="copy_script">Copiar script</string>
+    <string name="run_bookmarklet">Ejecutar en la página actual</string>
+    <string name="bookmarklet_badge">Bookmarklet (JavaScript)</string>
+    <string name="add_bookmark_title">Añadir marcador</string>
+    <string name="bookmarklet_hint_tip">Consejo: Ingresa javascript:… para crear un script bookmarklet</string>
+    <string name="search_bookmarks_hint">Buscar marcadores…</string>
+    <string name="script_copied">JavaScript copiado al portapapeles</string>
+    <string name="running_bookmarklet">Ejecutando: %s</string>
+    <string name="no_active_page_for_bookmarklet">Abre una página web primero para ejecutar el bookmarklet</string>
+
+    <!-- Content Filters & Custom Filters -->
+    <string name="action_add_filter_via_url">+ Añadir filtro por URL</string>
+    <string name="action_create_custom_filter">Crear filtros personalizados</string>
+    <string name="filter_auto_update_period_title">Periodo de actualización automática</string>
+    <string name="add_filter_url_title">Añadir filtro por URL</string>
+    <string name="add_filter_url_desc">Suscribirse a una lista de filtros externa mediante URL</string>
+    <string name="create_custom_filter_title">Crear filtro personalizado</string>
+    <string name="create_custom_filter_desc">Escribir reglas de Adblock/uBlock personalizadas</string>
+    <string name="edit_custom_filter_title">Editar filtro personalizado</string>
+    <string name="filter_name_hint">Nombre del filtro</string>
+    <string name="filter_url_hint">URL del filtro (https://…)</string>
+    <string name="filter_rules_hint">Ingresa reglas de filtro (una por línea)…</string>
+    <string name="add_filter_action">Añadir filtro</string>
+    <string name="save_filter_action">Guardar filtro</string>
+    <string name="filter_name_required">El nombre del filtro no puede estar vacío</string>
+    <string name="filter_url_invalid">Ingresa una URL HTTP/HTTPS válida</string>
+    <string name="filter_rules_required">Las reglas no pueden estar vacías</string>
+    <string name="filter_added_success">Filtro \'%1$s\' añadido y compilado</string>
+    <string name="filter_added_download_pending">Filtro \'%1$s\' añadido; descarga pendiente</string>
+    <string name="custom_filter_saved">Filtro personalizado \'%1$s\' guardado</string>
+    <string name="custom_filter_deleted">Filtro \'%1$s\' eliminado</string>
+    <string name="delete_custom_filter_title">Eliminar filtro personalizado</string>
+    <string name="delete_custom_filter_confirm">¿Estás seguro de que deseas eliminar \'%1$s\'?</string>
+    <string name="filter_badge_custom">PERSONALIZADO</string>
+
+    <!-- Incognito Tabs Notification -->
+    <string name="incognito_tabs_notification_title">Pestañas de incógnito</string>
+    <string name="close_all_incognito_tabs">Cerrar todas las pestañas de incógnito</string>
+    <string name="incognito_tabs_open_single">1 pestaña de incógnito abierta</string>
+    <string name="incognito_tabs_open_multi">%1$d pestañas de incógnito abiertas</string>
+    <string name="all_incognito_tabs_closed">Todas las pestañas de incógnito cerradas</string>
+
+    <!-- Tab Switcher Undo Toast -->
+    <string name="undo">Deshacer</string>
+    <string name="tab_closed_toast">Se cerró %s</string>
+    <string name="tabs_closed_toast">Se cerraron %1$d pestañas</string>
+    <string name="tab_archived_toast">Se archivó %s</string>
+    <string name="tabs_archived_toast">Se archivaron %1$d pestañas inactivas</string>
+    <string name="tab_restored_toast">Se restauró %s</string>
+    <string name="new_tab_group">Nuevo grupo de pestañas</string>
+    <string name="edit_tab_group">Editar grupo de pestañas</string>
+    <string name="move_to_group">Mover al grupo</string>
+    <string name="remove_from_group">Quitar del grupo</string>
+    <string name="archive_tab">Archivar pestaña</string>
+    <string name="restore_tab">Restaurar pestaña</string>
+    <string name="restore_all_tabs">Restaurar todas</string>
+    <string name="archived_tabs">Pestañas archivadas</string>
+    <string name="auto_archive_settings">Configuración de auto-archivado</string>
+    <string name="ungroup_tabs">Desagrupar pestañas</string>
+    <string name="close_group">Cerrar grupo</string>
+
+    <!-- Visual Element Blocker (Zapper) -->
+    <string name="block_element">Bloquear elemento</string>
+    <string name="block_element_hint">Toca un elemento para bloquearlo</string>
+    <string name="element_blocked_toast">Elemento bloqueado y regla guardada</string>
+    <string name="edit_bookmark">Editar marcador</string>
+    <string name="bookmark_name">Nombre</string>
+    <string name="bookmark_url">URL</string>
+    <string name="bookmark_saved">Marcador guardado</string>
+
+    <!-- Clear on exit, pull to refresh, and force dark mode -->
+    <string name="clear_on_exit_title">Borrar datos al salir</string>
+    <string name="clear_on_exit_desc">Borra pestañas abiertas, historial, caché, cookies y almacenamiento web al salir</string>
+    <string name="pull_to_refresh_title">Deslizar para recargar</string>
+    <string name="pull_to_refresh_desc">Desliza hacia abajo desde la parte superior para recargar páginas web</string>
+    <string name="force_dark_title">Forzar modo oscuro</string>
+    <string name="force_dark_desc">Oscurece automáticamente el contenido web cuando usas tema oscuro</string>
+    <string name="accessibility_force_dark_mode_title">Forzar modo oscuro</string>
+    <string name="accessibility_force_dark_mode_desc">Oscurece automáticamente el contenido web cuando usas tema oscuro</string>
+
+    <!-- Downloads search and categories -->
+    <string name="search_downloads_hint">Buscar descargas…</string>
+    <string name="filter_all">Todos</string>
+    <string name="filter_apks">APKs</string>
+    <string name="filter_images">Imágenes</string>
+    <string name="filter_videos">Videos</string>
+    <string name="filter_documents">Documentos</string>
+
+    <!-- Extended Site Permission categories -->
+    <string name="permission_notifications">Notificaciones</string>
+    <string name="permission_javascript">JavaScript</string>
+    <string name="permission_popups">Ventanas emergentes y redirecciones</string>
+    <string name="permission_autoplay">Reproducción automática</string>
+    <string name="permission_images">Imágenes</string>
+    <string name="permission_zoom">Zoom</string>
+    <string name="permission_mixed_content">Contenido inseguro</string>
+    <string name="permission_google_signin">Inicio de sesión con Google</string>
+    <string name="permission_auto_shred">Olvidar al cerrar</string>
+    <string name="permission_sensors">Sensores de movimiento</string>
+    <string name="permission_clipboard">Portapapeles</string>
+    <string name="permission_sound">Sonido</string>
+    <string name="permission_auto_downloads">Descargas automáticas</string>
+    <string name="permission_wake_lock">Mantener pantalla encendida</string>
+    <string name="permission_webrtc">Manejo de IP WebRTC</string>
+
+    <string name="wake_lock_settings_title">Mantener pantalla encendida</string>
+    <string name="wake_lock_settings_desc">Sitios autorizados para evitar que la pantalla se apague</string>
+    <string name="webrtc_settings_title">Manejo de IP WebRTC</string>
+    <string name="webrtc_settings_desc">Prevenir filtración de IP local durante conexiones WebRTC</string>
+    <string name="webrtc_protection_title">Protección de IP WebRTC</string>
+    <string name="webrtc_protection_desc">Prevenir filtración de dirección IP local y pública vía WebRTC</string>
+
+    <string name="notifications_settings_title">Notificaciones</string>
+    <string name="notifications_settings_desc">Sitios que envían notificaciones en tu navegador</string>
+    <string name="javascript_settings_title">JavaScript</string>
+    <string name="javascript_settings_desc">JavaScript impulsa la mayoría de los sitios web modernos</string>
+    <string name="popups_settings_title">Ventanas emergentes y redirecciones</string>
+    <string name="popups_settings_desc">Sitios autorizados para abrir nuevas ventanas o pestañas</string>
+    <string name="autoplay_settings_title">Reproducción automática</string>
+    <string name="autoplay_settings_desc">Sitios que pueden reproducir audio o video automáticamente</string>
+    <string name="images_settings_title">Imágenes</string>
+    <string name="images_settings_desc">Sitios autorizados para mostrar imágenes</string>
+    <string name="zoom_settings_title">Zoom</string>
+    <string name="zoom_settings_desc">Permite a los sitios controlar o prevenir el zoom con los dedos</string>
+    <string name="mixed_content_settings_title">Contenido inseguro</string>
+    <string name="mixed_content_settings_desc">Sitios autorizados para cargar recursos inseguros (HTTP) en páginas HTTPS</string>
+    <string name="google_signin_settings_title">Inicio de sesión con Google</string>
+    <string name="google_signin_settings_desc">Sitios autorizados para mostrar avisos de inicio de sesión de Google</string>
+    <string name="auto_shred_settings_title">Borrar datos al cerrar pestaña</string>
+    <string name="auto_shred_settings_desc">Sitios que eliminan automáticamente cookies y datos al cerrarse</string>
+    <string name="forget_site_on_close">Olvidar este sitio al cerrar</string>
+    <string name="forget_site_on_close_desc">Borra las cookies y datos del sitio al cerrar su pestaña</string>
+    <string name="sensors_settings_title">Sensores de movimiento</string>
+    <string name="sensors_settings_desc">Sitios autorizados para acceder a sensores de movimiento y luz</string>
+    <string name="clipboard_settings_title">Portapapeles</string>
+    <string name="clipboard_settings_desc">Sitios autorizados para leer y escribir en tu portapapeles</string>
+    <string name="sound_settings_title">Sonido</string>
+    <string name="sound_settings_desc">Sitios autorizados para reproducir sonido</string>
+    <string name="auto_downloads_settings_title">Descargas automáticas</string>
+    <string name="auto_downloads_settings_desc">Sitios autorizados para descargar múltiples archivos automáticamente</string>
+
+    <!-- Permission dialog redesign -->
+    <string name="perm_dialog_always_allow">Permitir siempre</string>
+    <string name="perm_dialog_allow_once">Permitir esta vez</string>
+    <string name="perm_dialog_block">Bloquear</string>
+    <string name="perm_dialog_wants_access">%1$s quiere acceder a tu %2$s</string>
+    <string name="perm_notifications_desc">Este sitio quiere enviarte notificaciones del navegador.</string>
+    <string name="perm_camera_desc">Este sitio quiere acceder a tu cámara.</string>
+    <string name="perm_mic_desc">Este sitio quiere acceder a tu micrófono.</string>
+    <string name="perm_location_desc">Este sitio quiere conocer tu ubicación precisa.</string>
+    <string name="perm_camera_mic_desc">Este sitio quiere acceder a tu cámara y micrófono.</string>
+
+    <!-- Content sections -->
+    <string name="site_permissions_content_header">Contenido</string>
+    <string name="site_content_desc">Ajustes por sitio de JavaScript, imágenes, emergentes, auto-reproducción y zoom</string>
+
+    <!-- Global policy labels -->
+    <string name="policy_blocked_label">Bloqueado</string>
+    <string name="policy_allowed_label">Permitido</string>
+    <string name="policy_ask_label">Preguntar (predeterminado)</string>
+    <string name="no_exceptions_set">Sin excepciones de sitio</string>
+
+    <!-- Advanced site settings -->
+    <string name="cookies_site_data_title">Cookies y datos de sitios</string>
+    <string name="cookies_site_data_desc">Controla cómo los sitios almacenan cookies y datos</string>
+    <string name="desktop_site_settings_title">Sitio para computadora</string>
+    <string name="desktop_site_settings_desc">Mostrar la versión para computadora de los sitios web</string>
+    <string name="protected_content_settings_title">Contenido protegido</string>
+    <string name="protected_content_settings_desc">Permitir a los sitios reproducir contenido protegido (DRM)</string>
+    <string name="add_site_exception">Añadir excepción de sitio</string>
+    <string name="add_site_exception_hint">Ingresa un sitio (ej. ejemplo.com)</string>
+    <string name="site_permissions_for">Permisos para %s</string>
+    <string name="clear_site_data_for">Borrar datos para %s</string>
+    <string name="advanced_site_settings_header">Avanzado</string>
+    <string name="cookies_all_allowed">Todas las cookies permitidas</string>
+    <string name="cookies_third_party_blocked">Terceros bloqueados</string>
+    <string name="cookies_all_blocked">Todas bloqueadas</string>
+    <string name="desktop_site_enabled">Activado</string>
+    <string name="desktop_site_disabled">Desactivado</string>
+    <string name="protected_content_allow">Permitir</string>
+    <string name="protected_content_block">Bloquear</string>
+    <string name="single_site_settings_tag">SingleSiteSettingsSheet</string>
+    <string name="reset_site_permissions">Restablecer permisos</string>
+    <string name="default_permission">Predeterminado</string>
+    <string name="permission_default_label">Preguntar (predeterminado)</string>
+
+    <!-- Custom Blocked Elements strings -->
+    <string name="custom_blocked_elements_title">Elementos bloqueados personalizados</string>
+    <string name="custom_blocked_elements_single">1 elemento bloqueado en este sitio</string>
+    <string name="custom_blocked_elements_plural">%d elementos bloqueados en este sitio</string>
+    <string name="custom_blocked_elements_reset_done">Elementos bloqueados restablecidos en %s</string>
+
+    <!-- Certificate & Security Dialog strings -->
+    <string name="certificate_info_title">Detalles de seguridad</string>
+    <string name="certificate_issued_to">Emitido para</string>
+    <string name="certificate_issued_by">Emitido por</string>
+    <string name="certificate_validity">Validez</string>
+    <string name="certificate_valid_from">Emitido el: %s</string>
+    <string name="certificate_valid_to">Expira el: %s</string>
+    <string name="certificate_common_name">Nombre común (CN): %s</string>
+    <string name="certificate_organization">Organización (O): %s</string>
+    <string name="certificate_organizational_unit">Unidad organizacional (OU): %s</string>
+    <string name="certificate_secure_explanation">Tu conexión a este sitio está cifrada. Terceros en la red no pueden ver ni alterar tu actividad, contraseñas o datos personales.</string>
+    <string name="certificate_insecure_explanation">Tu conexión a este sitio no está cifrada (HTTP). Cualquiera en la misma red o Wi-Fi puede monitorear o modificar esta página.</string>
+
+    <!-- Desktop Site toggle in Shields panel -->
+    <string name="desktop_site_toggle_title">Sitio para computadora</string>
+    <string name="desktop_site_toggle_desc">Solicitar la versión de escritorio de este sitio web</string>
+
+    <!-- Shields / Ad blocking per-site item in SingleSiteSettingsSheet -->
+    <string name="single_site_shields_title">Escudos de protección</string>
+    <string name="single_site_blocking_level_title">Nivel de bloqueo de anuncios y rastreadores</string>
+
+    <!-- Userscripts Manager -->
+    <string name="userscripts_title">Scripts de usuario</string>
+    <string name="userscripts_desc">Scripts de usuario personalizados y extensiones</string>
+    <string name="userscripts_count_format">%1$d de %2$d activos</string>
+    <string name="userscripts_toolbar_title">UserScripts</string>
+    <string name="userscripts_toolbar_subtitle">Tampermonkey / Violentmonkey</string>
+    <string name="userscripts_disabled_scripts_blocked">Desactivado (Bloquear scripts está ACTIVO)</string>
+    <string name="userscripts_blocked_banner_title">Bloquear scripts está activo</string>
+    <string name="userscripts_blocked_banner_desc">Todos los UserScripts están pausados. Toca para gestionar el bloqueo de scripts en Escudos.</string>
+    <string name="userscripts_empty_title">No hay scripts instalados</string>
+    <string name="userscripts_empty_desc">Añade scripts personalizados para modificar páginas web, añadir funciones o automatizar tareas.</string>
+    <string name="userscripts_add_script">Añadir script</string>
+    <string name="userscripts_update_scripts">Buscar actualizaciones</string>
+    <string name="userscripts_option_new">Nuevo script</string>
+    <string name="userscripts_option_new_desc">Crear un nuevo script manualmente</string>
+    <string name="userscripts_option_import_url">Importar desde URL</string>
+    <string name="userscripts_option_import_url_desc">Instalar desde GreasyFork, GitHub o enlace web</string>
+    <string name="userscripts_option_import_file">Importar desde archivo</string>
+    <string name="userscripts_option_import_file_desc">Cargar script desde el almacenamiento (.user.js)</string>
+    <string name="userscripts_import_url_title">Importar desde URL</string>
+    <string name="userscripts_import_url_hint">https://ejemplo.com/script.user.js</string>
+    <string name="userscripts_import_url_btn">Instalar</string>
+    <string name="userscripts_installing">Descargando script…</string>
+    <string name="userscripts_installed_success">Se instaló \"%s\"</string>
+    <string name="userscripts_updated_count">Se actualizaron %1$d de %2$d script(s)</string>
+    <string name="userscripts_up_to_date">Todos los scripts están al día</string>
+    <string name="userscripts_no_sources">No se encontraron URL de actualización para los scripts instalados</string>
+    <string name="userscripts_editor_title_new">Nuevo script</string>
+    <string name="userscripts_editor_title_edit">Editar script</string>
+    <string name="userscripts_save">Guardar</string>
+    <string name="userscripts_delete">Eliminar</string>
+    <string name="userscripts_delete_dialog_title">¿Eliminar script de usuario?</string>
+    <string name="userscripts_delete_warning_desc">¿Estás seguro de que deseas eliminar este script? Esta acción no se puede deshacer.</string>
+    <string name="userscripts_delete_confirm_title">¿Eliminar script?</string>
+    <string name="userscripts_delete_confirm_msg">¿Estás seguro de que deseas eliminar \"%s\"?</string>
+    <string name="userscripts_deleted">Script eliminado</string>
+    <string name="userscripts_saved">Script guardado con éxito</string>
+    <string name="userscripts_invalid_meta">El script debe contener // ==UserScript== y // ==/UserScript==</string>
+    <string name="userscripts_menu_commands_title">Comandos de script</string>
+    <string name="userscripts_install_dialog_title">Instalar UserScript</string>
+    <string name="userscripts_fetching">Obteniendo detalles del script…</string>
+    <string name="userscripts_target_sites">SITIOS DESTINO</string>
+    <string name="userscripts_permissions_title">PERMISOS Y CAPACIDADES</string>
+    <string name="userscripts_perm_network_warning_title">Acceso a red entre orígenes</string>
+    <string name="userscripts_perm_network_warning">Este script puede realizar solicitudes a servidores externos y transmitir datos.</string>
+    <string name="userscripts_perm_network_warning_connect">Solicita acceso a red externa hacia: %1$s</string>
+    <string name="userscripts_perm_none">Sin permisos especiales solicitados</string>
+    <string name="userscripts_btn_view_source">Ver código</string>
+    <string name="userscripts_btn_cancel">Cancelar</string>
+    <string name="userscripts_btn_install">Instalar</string>
+    <string name="userscripts_all_sites">Todos los sitios web</string>
+    <string name="userscripts_install_failed">Error al descargar el script de usuario</string>
+    <string name="userscripts_notification_channel_name">Alertas de UserScript</string>
+    <string name="userscripts_notification_channel_desc">Alertas y mensajes emitidos por scripts de usuario activos</string>
+</resources>
