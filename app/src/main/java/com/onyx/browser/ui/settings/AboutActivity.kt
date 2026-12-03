@@ -207,7 +207,7 @@ class AboutActivity : AppCompatActivity() {
                                 .setTitle("Update Check")
                                 .setMessage(result.message)
                                 .setPositiveButton(R.string.view_on_github) { _, _ ->
-                                    openUrl("https://github.com/abidhasansojib/onyx-browser/releases")
+                                    openUrl("https://github.com/joseftobbias/onyx-browser-pro/releases")
                                 }
                                 .setNegativeButton(R.string.cancel, null)
                                 .show()
@@ -225,14 +225,14 @@ class AboutActivity : AppCompatActivity() {
     }
 
     private fun setupLinks() {
-        // Community & Support (Telegram)
+        // Community & Support (GitHub Profile)
         binding.rowContactDeveloper.setOnClickListener {
-            openUrl("https://t.me/abidhasansojib")
+            openUrl("https://github.com/joseftobbias")
         }
 
         // Report Bug (GitHub Issues)
         binding.rowReportBug.setOnClickListener {
-            openUrl("https://github.com/abidhasansojib/onyx-browser/issues")
+            openUrl("https://github.com/joseftobbias/onyx-browser-pro/issues")
         }
     }
 

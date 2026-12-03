@@ -526,7 +526,7 @@
                                 android:layout_width="22dp"
                                 android:layout_height="22dp"
                                 android:layout_gravity="center"
-                                app:srcCompat="@drawable/ic_brand_telegram"
+                                app:srcCompat="@drawable/ic_brand_github"
                                 app:tint="?attr/colorPrimary" />
                         </FrameLayout>
 

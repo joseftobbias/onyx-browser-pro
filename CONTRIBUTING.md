@@ -25,8 +25,8 @@ To build and test Onyx Browser on Linux, macOS, or Windows (WSL2):
 Clone the repository with submodules and run the setup script:
 
 ```bash
-git clone --recurse-submodules https://github.com/abidhasansojib/onyx-browser.git
-cd onyx-browser
+git clone --recurse-submodules https://github.com/joseftobbias/onyx-browser-pro.git
+cd onyx-browser-pro
 ./scripts/setup.sh
 ```
 

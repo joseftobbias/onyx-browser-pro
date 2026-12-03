@@ -6,14 +6,14 @@
 
 A fast, private, and lightweight browser for Android.
 
-[![Build & Release](https://github.com/abidhasansojib/onyx-browser/actions/workflows/build.yml/badge.svg)](https://github.com/abidhasansojib/onyx-browser/actions/workflows/build.yml)
-[![Latest Release](https://img.shields.io/github/v/release/abidhasansojib/onyx-browser?color=blue&label=Release)](https://github.com/abidhasansojib/onyx-browser/releases/latest)
+[![Build & Release](https://github.com/joseftobbias/onyx-browser-pro/actions/workflows/build.yml/badge.svg)](https://github.com/joseftobbias/onyx-browser-pro/actions/workflows/build.yml)
+[![Latest Release](https://img.shields.io/github/v/release/joseftobbias/onyx-browser-pro?color=blue&label=Release)](https://github.com/joseftobbias/onyx-browser-pro/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84.svg?logo=android&logoColor=white)](https://developer.android.com)
 [![License](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](LICENSE)
 
 <br />
 
-[**Download APK**](https://github.com/abidhasansojib/onyx-browser/releases/latest) • [**Features**](docs/FEATURES.md) • [**Architecture**](docs/ARCHITECTURE.md) • [**Contributing**](CONTRIBUTING.md) • [**Security**](SECURITY.md) • [**Report an Issue**](https://github.com/abidhasansojib/onyx-browser/issues)
+[**Download APK**](https://github.com/joseftobbias/onyx-browser-pro/releases/latest) • [**Features**](docs/FEATURES.md) • [**Architecture**](docs/ARCHITECTURE.md) • [**Contributing**](CONTRIBUTING.md) • [**Security**](SECURITY.md) • [**Report an Issue**](https://github.com/joseftobbias/onyx-browser-pro/issues)
 
 </div>
 
@@ -40,7 +40,7 @@ Onyx Fetch is a lightweight, privacy-focused web browser for Android. Built on A
 
 ## Download
 
-Get the latest APK from [**GitHub Releases**](https://github.com/abidhasansojib/onyx-browser/releases/latest):
+Get the latest APK from [**GitHub Releases**](https://github.com/joseftobbias/onyx-browser-pro/releases/latest):
 
 - **Most phones (recommended):** `arm64-v8a`
 - **Older phones (32-bit):** `armeabi-v7a`
@@ -56,8 +56,8 @@ Get the latest APK from [**GitHub Releases**](https://github.com/abidhasansojib/
 Prerequisites: **JDK 17**, **Android SDK (API 35)**, **Android NDK r26b+**, and **Rust stable** + `cargo-ndk`.
 
 ```bash
-git clone --recurse-submodules https://github.com/abidhasansojib/onyx-browser.git
-cd onyx-browser
+git clone --recurse-submodules https://github.com/joseftobbias/onyx-browser-pro.git
+cd onyx-browser-pro
 ./scripts/setup.sh
 ./gradlew :core:common:test testReleaseUnitTest assembleRelease
 ```

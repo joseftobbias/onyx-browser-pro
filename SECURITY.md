@@ -46,5 +46,5 @@ Security fixes apply to the latest release on `main`.
 If you discover a security or privacy vulnerability (such as a bridge/sandbox bypass, origin spoofing, cross-profile data leak, or CSP bypass):
 
 1. **Do not open a public GitHub issue.**
-2. **Use GitHub Private Vulnerability Reporting** via the repository's [**Security Advisories**](https://github.com/abidhasansojib/onyx-browser/security/advisories/new) page.
+2. **Use GitHub Private Vulnerability Reporting** via the repository's [**Security Advisories**](https://github.com/joseftobbias/onyx-browser-pro/security/advisories/new) page.
 3. Include the affected component (e.g., `PasskeyWebAuthnBridge.kt`, `ExternalNavigationHandler.kt`, `UserScriptBridge.kt`), reproduction steps or proof-of-concept, and impact assessment.

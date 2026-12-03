@@ -22,8 +22,8 @@ import java.util.regex.Pattern
 
 object AppUpdateManager {
 
-    private const val GITHUB_REPO_OWNER = "abidhasansojib"
-    private const val GITHUB_REPO_NAME = "onyx-browser"
+    private const val GITHUB_REPO_OWNER = "joseftobbias"
+    private const val GITHUB_REPO_NAME = "onyx-browser-pro"
     private const val GITHUB_ATOM_URL = "https://github.com/$GITHUB_REPO_OWNER/$GITHUB_REPO_NAME/releases.atom"
     private const val GITHUB_LATEST_WEB_URL = "https://github.com/$GITHUB_REPO_OWNER/$GITHUB_REPO_NAME/releases/latest"
     private const val GITHUB_RELEASES_WEB_URL = "https://github.com/$GITHUB_REPO_OWNER/$GITHUB_REPO_NAME/releases"

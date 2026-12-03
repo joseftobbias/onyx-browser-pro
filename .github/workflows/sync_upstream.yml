@@ -22,7 +22,7 @@ jobs:
   sync:
     name: Sync Brave adblock-rust & Filter Lists
     # Strictly ensure this only runs on the main repository, never on forks
-    if: github.repository == 'abidhasansojib/onyx-browser'
+    if: github.repository == 'joseftobbias/onyx-browser-pro'
     runs-on: ubuntu-24.04
 
     steps:

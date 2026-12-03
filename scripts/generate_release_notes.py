@@ -14,7 +14,7 @@ import sys
 def parse_args():
     parser = argparse.ArgumentParser(description="Generate categorized release notes.")
     parser.add_argument("--tag", required=True, help="Current release tag (e.g. v1.3.45)")
-    parser.add_argument("--repo", default="abidhasansojib/onyx-browser", help="GitHub repository (owner/repo)")
+    parser.add_argument("--repo", default="joseftobbias/onyx-browser-pro", help="GitHub repository (owner/repo)")
     parser.add_argument("--output", default="release_notes.md", help="Output Markdown file path")
     parser.add_argument("--apks-dir", default=None, help="Directory containing packaged APKs & SHA256SUMS.txt")
     return parser.parse_args()

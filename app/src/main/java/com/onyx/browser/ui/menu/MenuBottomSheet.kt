@@ -308,7 +308,7 @@ class MenuBottomSheet : BottomSheetDialogFragment() {
     }
 
     private fun sharePage() {
-        val url = currentUrl.ifBlank { "https://github.com/abidhasansojib/onyx-browser" }
+        val url = currentUrl.ifBlank { "https://github.com/joseftobbias/onyx-browser-pro" }
         val sendIntent = Intent().apply {
             action = Intent.ACTION_SEND
             putExtra(Intent.EXTRA_TEXT, url)
