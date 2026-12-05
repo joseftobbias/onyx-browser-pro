@@ -27,6 +27,8 @@ camerax = "1.3.4"
 mlkitBarcode = "17.3.0"
 workRuntimeKtx = "2.10.0"
 credentials = "1.3.0"
+media3 = "1.5.1"
+androidsvg = "1.4"
 junit = "4.13.2"
 mockk = "1.13.12"
 
@@ -64,6 +66,10 @@ mlkit-barcode-scanning = { group = "com.google.mlkit", name = "barcode-scanning"
 androidx-work-runtime-ktx = { group = "androidx.work", name = "work-runtime-ktx", version.ref = "workRuntimeKtx" }
 androidx-credentials = { group = "androidx.credentials", name = "credentials", version.ref = "credentials" }
 androidx-credentials-play-services-auth = { group = "androidx.credentials", name = "credentials-play-services-auth", version.ref = "credentials" }
+media3-exoplayer = { group = "androidx.media3", name = "media3-exoplayer", version.ref = "media3" }
+media3-ui = { group = "androidx.media3", name = "media3-ui", version.ref = "media3" }
+media3-datasource-okhttp = { group = "androidx.media3", name = "media3-datasource-okhttp", version.ref = "media3" }
+androidsvg = { group = "com.caverock", name = "androidsvg", version.ref = "androidsvg" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
 mockk = { group = "io.mockk", name = "mockk", version.ref = "mockk" }
 

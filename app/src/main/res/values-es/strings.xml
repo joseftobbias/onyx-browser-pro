@@ -837,4 +837,10 @@
     <string name="webview_update_message">Tu motor de navegación es %1$s (versión %2$s). Una versión más reciente puede corregir errores y mejorar la compatibilidad. ¿Quieres actualizarlo ahora?</string>
     <string name="webview_update_yes">Sí</string>
     <string name="webview_update_no">No</string>
+    <string name="video_player_error">Error de reproducción: %1$s</string>
+    <string name="image_viewer_load_failed">No se pudo cargar la imagen</string>
+    <string name="image_viewer_open_with">Abrir con otra app</string>
+    <string name="videos_found_on_page">Videos encontrados en esta página (%1$d)</string>
+    <string name="video_download_started">Video guardado: %1$s</string>
+    <string name="video_download_failed">Error al descargar el video: %1$s</string>
 </resources>

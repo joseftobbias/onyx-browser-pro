@@ -56,6 +56,9 @@ Single source of truth for Onyx Browser capabilities and status.
 - `[x]` **Background Playback & Foreground Service**: Uninterrupted audio/video playback with Page Visibility interception, YouTube `_lact` keep-alive, `MediaPlaybackService` lockscreen controls, W3C `setPositionState` progress, high-res artwork resolution, and headphone disconnect pause.
 - `[x]` **Picture-in-Picture (PiP)**: Stylesheet-only active video isolation, Android 12+ `setAutoEnterEnabled` + Android 8–11 `onUserLeaveHint` transitions, clamped `[0.5, 2.0]` aspect ratios, and deterministic expand-vs-close lifecycle handling (`PipController`).
 - `[x]` **Battery & CPU Tab Governor**: Suspends background tabs while keeping timers active only on the media-playing tab.
+- `[x]` **Internal Video Player (`VideoPlayerActivity`)**: ExoPlayer (Media3) playback for downloaded video files with native controller, immersive fullscreen, and rotation support.
+- `[x]` **Internal Image Viewer (`ImageViewerActivity`)**: Compose image viewer with pinch-zoom, pan, double-tap zoom, SVG rendering (androidsvg), share, and open-with-external-app actions.
+- `[x]` **Web Video Sniffer & HLS Downloader**: `video_sniffer.js` collects direct video and `.m3u8` URLs from `<video>`/`<source>` elements and media data-attributes on page finish; detected streams are offered via dialog and downloaded through `DownloadEngineManager` (progressive files) or `StreamDownloadHelper` (HLS segment concatenation to `.ts`/`.mp4`).
 
 ---
 

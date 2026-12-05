@@ -1704,6 +1704,7 @@ class MainActivity : AppCompatActivity(), TabActionCallback {
                 promptDialog.showSafely(supportFragmentManager)
             }
         }
+        client.onVideosDetected = { json -> handlePageVideosDetected(json, webView) }
         webView.webViewClient = client
 
         webView.webChromeClient = BrowserWebChromeClient(
@@ -2421,6 +2422,97 @@ class MainActivity : AppCompatActivity(), TabActionCallback {
             } catch (_: ActivityNotFoundException) {
             }
         }
+    }
+
+    private val promptedVideoPages = mutableSetOf<String>()
+
+    private fun handlePageVideosDetected(json: String?, webView: BrowserWebView) {
+        if (json.isNullOrBlank() || json == "[]" || isFinishing || isDestroyed) return
+        val pageUrl = webView.url ?: return
+        if (!promptedVideoPages.add(pageUrl)) return
+
+        val items = try {
+            val arr = org.json.JSONArray(json)
+            (0 until arr.length()).mapNotNull { i ->
+                val obj = arr.optJSONObject(i) ?: return@mapNotNull null
+                val url = obj.optString("url")
+                if (url.isBlank()) return@mapNotNull null
+                Triple(url, obj.optString("kind", "file"), obj.optString("label", "video"))
+            }
+        } catch (_: Exception) {
+            emptyList()
+        }
+        if (items.isEmpty()) return
+
+        val labels = items.map { (_, kind, label) ->
+            val suffix = if (kind == "hls") " (HLS)" else ""
+            "$label$suffix"
+        }.toTypedArray()
+
+        runOnUiThread {
+            if (isFinishing || isDestroyed) return@runOnUiThread
+            MaterialAlertDialogBuilder(this)
+                .setTitle(getString(R.string.videos_found_on_page, items.size))
+                .setItems(labels) { _, which ->
+                    val (url, kind, label) = items[which]
+                    startWebVideoDownload(webView, url, kind, label, pageUrl)
+                }
+                .setNegativeButton(android.R.string.cancel, null)
+                .show()
+        }
+    }
+
+    private fun startWebVideoDownload(
+        webView: BrowserWebView,
+        url: String,
+        kind: String,
+        label: String,
+        pageUrl: String
+    ) {
+        val userAgent = try { webView.settings.userAgentString } catch (_: Exception) { "" }
+        val cookies = try { android.webkit.CookieManager.getInstance().getCookie(url) } catch (_: Exception) { "" }
+
+        if (kind == "hls") {
+            lifecycleScope.launch(Dispatchers.IO) {
+                val result = runCatching {
+                    com.onyx.browser.download.StreamDownloadHelper.downloadHlsStream(
+                        context = this@MainActivity,
+                        playlistUrl = url,
+                        referer = pageUrl,
+                        cookies = cookies,
+                        userAgent = userAgent,
+                        suggestedName = label
+                    )
+                }
+                withContext(Dispatchers.Main) {
+                    if (result.isSuccess) {
+                        Toast.makeText(this@MainActivity, getString(R.string.video_download_started, File(result.getOrThrow()).name), Toast.LENGTH_LONG).show()
+                    } else {
+                        Toast.makeText(this@MainActivity, getString(R.string.video_download_failed, result.exceptionOrNull()?.message ?: ""), Toast.LENGTH_LONG).show()
+                    }
+                }
+            }
+            return
+        }
+
+        val fileName = label.ifBlank { com.onyx.browser.download.DownloadHandler.extractFileNameFromUrl(url) ?: "video.mp4" }
+        val ext = fileName.substringAfterLast('.', "mp4").lowercase()
+        val mimeType = when (ext) {
+            "webm" -> "video/webm"
+            "mov" -> "video/quicktime"
+            "mkv" -> "video/x-matroska"
+            "ts", "m2ts" -> "video/mp2t"
+            else -> "video/mp4"
+        }
+        com.onyx.browser.download.DownloadEngineManager.enqueueDownload(
+            context = this,
+            url = url,
+            fileName = fileName,
+            mimeType = mimeType,
+            userAgent = userAgent,
+            cookies = cookies,
+            referer = pageUrl
+        )
     }
 
     private var lastPromptedUpdateTag: String? = null

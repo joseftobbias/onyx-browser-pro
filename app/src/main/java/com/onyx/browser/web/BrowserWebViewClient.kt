@@ -61,6 +61,9 @@ open class BrowserWebViewClient(
             externalNavigationHandler.onOpenInAppPrompt = value
         }
 
+    /** Called with a JSON array string of downloadable video sources found on the page. */
+    var onVideosDetected: ((String) -> Unit)? = null
+
     @Volatile
     private var currentPageUrl: String = ""
     @Volatile
@@ -1440,6 +1443,24 @@ open class BrowserWebViewClient(
             if (!isSyntheticError && !isFinishedAuthOrMeta) {
                 view?.evaluateJavascript(TouchBridge.TOUCH_LISTENER_JS, null)
                 DsdHydrationFix.applyFix(view)
+            }
+
+            // Video sniffer — collect downloadable media URLs (direct files and HLS playlists)
+            if (!isSyntheticError && !isFinishedAuthOrMeta && onVideosDetected != null) {
+                val snifferJs = AssetScriptLoader.getCachedOrFallback(AssetScriptLoader.SCRIPT_VIDEO_SNIFFER) { "" }
+                if (snifferJs.isNotEmpty()) {
+                    view?.let { v ->
+                        v.evaluateJavascript(snifferJs, null)
+                        v.postDelayed({
+                            try {
+                                v.evaluateJavascript(
+                                    "window.__onyxCollectVideos ? window.__onyxCollectVideos() : '[]'",
+                                    null
+                                ) { raw -> onVideosDetected?.invoke(raw) }
+                            } catch (_: Throwable) {}
+                        }, 1500)
+                    }
+                }
             }
 
             // DevTools auto-persistence across page navigations

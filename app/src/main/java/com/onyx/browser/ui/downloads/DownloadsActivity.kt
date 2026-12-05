@@ -102,6 +102,13 @@ class DownloadsActivity : ComponentActivity() {
 
     companion object {
         const val EXTRA_INSTALL_APK_PATH = "com.onyx.browser.extra.INSTALL_APK_PATH"
+
+        private val VIDEO_EXTENSIONS = setOf(
+            "mp4", "m4v", "mkv", "webm", "mov", "3gp", "3g2", "avi", "flv", "wmv", "mpg", "mpeg", "ts", "m2ts"
+        )
+        private val IMAGE_EXTENSIONS = setOf(
+            "jpg", "jpeg", "png", "webp", "gif", "bmp", "svg", "heic", "heif", "avif", "ico"
+        )
     }
 
     private lateinit var viewModel: DownloadsViewModel
@@ -428,6 +435,24 @@ class DownloadsActivity : ComponentActivity() {
             }
             startActivity(intent)
             finish()
+            return
+        }
+
+        val ext = targetItem.fileName.substringAfterLast('.', "").lowercase()
+        val mime = targetItem.mimeType.lowercase()
+        val isVideo = mime.startsWith("video/") || ext in VIDEO_EXTENSIONS
+        val isImage = mime.startsWith("image/") || ext in IMAGE_EXTENSIONS
+        if (isVideo || isImage) {
+            val openPath = if (targetItem.filePath.startsWith("content://", ignoreCase = true)) {
+                targetItem.filePath
+            } else {
+                resolvedPath
+            }
+            if (isVideo) {
+                com.onyx.browser.media.VideoPlayerActivity.start(this, openPath, targetItem.fileName)
+            } else {
+                com.onyx.browser.media.ImageViewerActivity.start(this, openPath, targetItem.fileName)
+            }
             return
         }
 

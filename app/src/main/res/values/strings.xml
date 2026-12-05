@@ -837,6 +837,12 @@
     <string name="webview_update_message">Your web browser engine is %1$s (version %2$s). A newer version can fix bugs and improve compatibility. Do you want to update it now?</string>
     <string name="webview_update_yes">Yes</string>
     <string name="webview_update_no">No</string>
+    <string name="video_player_error">Playback error: %1$s</string>
+    <string name="image_viewer_load_failed">Could not load image</string>
+    <string name="image_viewer_open_with">Open with another app</string>
+    <string name="videos_found_on_page">Videos found on this page (%1$d)</string>
+    <string name="video_download_started">Video saved: %1$s</string>
+    <string name="video_download_failed">Video download failed: %1$s</string>
 </resources>
 
 

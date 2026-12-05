@@ -18,11 +18,13 @@ object AssetScriptLoader {
     const val SCRIPT_PASSKEY_POLYFILL = "scripts/passkey_webauthn_polyfill.js"
     const val SCRIPT_MEDIA_OBSERVER = "scripts/media_playback_observer.js"
     const val SCRIPT_ADBLOCK_PROCEDURAL = "scripts/adblock_procedural_engine.js"
+    const val SCRIPT_VIDEO_SNIFFER = "scripts/video_sniffer.js"
 
     private val PRELOAD_SCRIPTS = arrayOf(
         SCRIPT_PASSKEY_POLYFILL,
         SCRIPT_MEDIA_OBSERVER,
-        SCRIPT_ADBLOCK_PROCEDURAL
+        SCRIPT_ADBLOCK_PROCEDURAL,
+        SCRIPT_VIDEO_SNIFFER
     )
 
     private val scriptCache = ConcurrentHashMap<String, String>()
