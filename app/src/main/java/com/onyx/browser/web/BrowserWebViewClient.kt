@@ -1455,8 +1455,8 @@ open class BrowserWebViewClient(
                             try {
                                 v.evaluateJavascript(
                                     "window.__onyxCollectVideos ? window.__onyxCollectVideos() : '[]'",
-                                    null
-                                ) { raw -> onVideosDetected?.invoke(raw) }
+                                    android.webkit.ValueCallback { raw -> onVideosDetected?.invoke(raw) }
+                                )
                             } catch (_: Throwable) {}
                         }, 1500)
                     }
