@@ -1060,6 +1060,11 @@ class MainActivity : AppCompatActivity(), TabActionCallback {
             }
         }
 
+        // Downloads Button
+        binding.btnDownloads.setOnClickListener {
+            openDownloads()
+        }
+
         // Tab Switcher Button
         binding.btnTabSwitcher.setOnClickListener {
             val activeTabId = tabManager.activeTab.value?.id
