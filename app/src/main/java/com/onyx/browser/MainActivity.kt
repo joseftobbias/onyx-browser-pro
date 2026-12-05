@@ -7,6 +7,7 @@ import android.app.PendingIntent
 import android.app.PictureInPictureParams
 import android.app.RemoteAction
 import android.app.SearchManager
+import android.content.ActivityNotFoundException
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
@@ -105,6 +106,7 @@ import com.onyx.browser.ui.theme.AccentColorManager
 import com.onyx.browser.update.AppUpdateManager
 import com.onyx.browser.update.AppUpdatePromptHelper
 import com.onyx.browser.update.UpdateInfo
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.google.android.material.snackbar.Snackbar
 import com.onyx.browser.web.TabActionCallback
 import kotlinx.coroutines.Dispatchers
@@ -880,6 +882,7 @@ class MainActivity : AppCompatActivity(), TabActionCallback {
 
         checkNotificationPermissionForDownloads()
         setupAppUpdateChecker()
+        maybeShowWebViewUpdatePrompt(savedInstanceState == null)
 
         lifecycleScope.launch {
             if (preferences.isClearOnExitEnabled && preferences.hasPendingExitClearance) {
@@ -2379,6 +2382,44 @@ class MainActivity : AppCompatActivity(), TabActionCallback {
         lifecycleScope.launch {
             delay(2500)
             runSilentUpdateChecks()
+        }
+    }
+
+    private fun maybeShowWebViewUpdatePrompt(isFreshStart: Boolean) {
+        if (!isFreshStart || isFinishing || isDestroyed) return
+
+        val webViewPackage = WebView.getCurrentWebViewPackage() ?: return
+        val packageName = webViewPackage.packageName
+        if (packageName != "com.google.android.webview" && packageName != "com.android.chrome") return
+
+        val providerName = when (packageName) {
+            "com.google.android.webview" -> "Android System WebView"
+            "com.android.chrome" -> "Chrome"
+            else -> packageName
+        }
+        val versionName = webViewPackage.versionName ?: ""
+
+        binding.root.postDelayed({
+            if (isFinishing || isDestroyed) return@postDelayed
+            MaterialAlertDialogBuilder(this)
+                .setTitle(R.string.webview_update_title)
+                .setMessage(getString(R.string.webview_update_message, providerName, versionName))
+                .setPositiveButton(R.string.webview_update_yes) { _, _ ->
+                    openWebViewPlayStore(packageName)
+                }
+                .setNegativeButton(R.string.webview_update_no, null)
+                .show()
+        }, 1200)
+    }
+
+    private fun openWebViewPlayStore(packageName: String) {
+        try {
+            startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("market://details?id=$packageName")))
+        } catch (_: ActivityNotFoundException) {
+            try {
+                startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://play.google.com/store/apps/details?id=$packageName")))
+            } catch (_: ActivityNotFoundException) {
+            }
         }
     }
 

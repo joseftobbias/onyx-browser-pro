@@ -833,4 +833,8 @@
     <string name="userscripts_install_failed">Error al descargar el script de usuario</string>
     <string name="userscripts_notification_channel_name">Alertas de UserScript</string>
     <string name="userscripts_notification_channel_desc">Alertas y mensajes emitidos por scripts de usuario activos</string>
+    <string name="webview_update_title">¿Actualizar WebView?</string>
+    <string name="webview_update_message">Tu motor de navegación es %1$s (versión %2$s). Una versión más reciente puede corregir errores y mejorar la compatibilidad. ¿Quieres actualizarlo ahora?</string>
+    <string name="webview_update_yes">Sí</string>
+    <string name="webview_update_no">No</string>
 </resources>

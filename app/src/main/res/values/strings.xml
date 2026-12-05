@@ -833,6 +833,10 @@
     <string name="userscripts_install_failed">Failed to download userscript</string>
     <string name="userscripts_notification_channel_name">Userscript Alerts</string>
     <string name="userscripts_notification_channel_desc">Alerts and messages posted by active userscripts</string>
+    <string name="webview_update_title">Update WebView?</string>
+    <string name="webview_update_message">Your web browser engine is %1$s (version %2$s). A newer version can fix bugs and improve compatibility. Do you want to update it now?</string>
+    <string name="webview_update_yes">Yes</string>
+    <string name="webview_update_no">No</string>
 </resources>
 
 
