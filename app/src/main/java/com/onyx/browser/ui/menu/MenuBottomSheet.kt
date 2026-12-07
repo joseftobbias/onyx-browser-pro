@@ -48,9 +48,6 @@ import com.onyx.browser.ui.downloads.DownloadsActivity
 import com.onyx.browser.ui.history.HistoryActivity
 import com.onyx.browser.ui.settings.SettingsActivity
 import com.onyx.browser.ui.theme.OnyxTheme
-import com.onyx.browser.update.AppUpdateManager
-import com.onyx.browser.update.AppUpdatePromptHelper
-import com.onyx.browser.update.UpdateInfo
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -125,7 +122,6 @@ class MenuBottomSheet : BottomSheetDialogFragment() {
 
                 var isBookmarked by remember { mutableStateOf(false) }
                 val db = AppDatabase.getInstance(requireContext())
-                val cachedUpdate = remember { AppUpdateManager.getCachedUpdate(requireContext()) }
                 val isDefault = remember { isDefaultBrowser() }
 
                 if (currentUrl.isNotBlank()) {
@@ -144,15 +140,7 @@ class MenuBottomSheet : BottomSheetDialogFragment() {
                         currentTitle = currentTitle,
                         isBookmarked = isBookmarked,
                         isDefaultBrowser = isDefault,
-                        cachedUpdate = cachedUpdate,
                         translateTargetLanguageName = prefs.targetTranslateLanguageName.ifBlank { "English" },
-                        onUpdateClick = {
-                            val act = activity as? AppCompatActivity
-                            dismiss()
-                            if (act != null && cachedUpdate != null) {
-                                AppUpdatePromptHelper.showUpdateAvailableDialog(act, cachedUpdate)
-                            }
-                        },
                         onSetDefaultBrowserClick = { promptSetDefaultBrowser() },
                         onToggleBookmark = {
                             if (currentUrl.isNotBlank()) {
@@ -343,9 +331,7 @@ fun MenuSheetLayout(
     currentTitle: String,
     isBookmarked: Boolean,
     isDefaultBrowser: Boolean = true,
-    cachedUpdate: UpdateInfo? = null,
     translateTargetLanguageName: String = "English",
-    onUpdateClick: (() -> Unit)? = null,
     onSetDefaultBrowserClick: (() -> Unit)? = null,
     onToggleBookmark: () -> Unit,
     onBookmarksClick: () -> Unit,
@@ -393,14 +379,6 @@ fun MenuSheetLayout(
                     .clip(RoundedCornerShape(2.dp))
                     .background(MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.6f))
             )
-
-            // Update Available Banner (if update available)
-            if (cachedUpdate != null) {
-                UpdateBannerCard(
-                    cachedUpdate = cachedUpdate,
-                    onClick = { onUpdateClick?.invoke() }
-                )
-            }
 
             // Top Shortcuts Quick Bar (Bookmarks, History, Downloads, Share)
             Row(
@@ -812,60 +790,4 @@ private fun DefaultBrowserBannerCard(
     }
 }
 
-@Composable
-private fun UpdateBannerCard(
-    cachedUpdate: UpdateInfo,
-    onClick: () -> Unit,
-    modifier: Modifier = Modifier
-) {
-    Surface(
-        shape = RoundedCornerShape(14.dp),
-        color = MaterialTheme.colorScheme.surfaceVariant,
-        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline.copy(alpha = 0.4f)),
-        modifier = modifier
-            .fillMaxWidth()
-            .padding(horizontal = 16.dp, vertical = 6.dp)
-            .clickable(onClick = onClick)
-    ) {
-        Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(14.dp),
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            Icon(
-                painter = painterResource(R.drawable.ic_refresh),
-                contentDescription = null,
-                tint = MaterialTheme.colorScheme.primary,
-                modifier = Modifier.size(26.dp)
-            )
-            Spacer(modifier = Modifier.width(12.dp))
-            Column(modifier = Modifier.weight(1f)) {
-                Text(
-                    text = stringResource(R.string.update_available_title),
-                    style = MaterialTheme.typography.titleSmall.copy(fontSize = 15.sp),
-                    fontWeight = FontWeight.Bold,
-                    color = MaterialTheme.colorScheme.onSurface
-                )
-                Text(
-                    text = stringResource(R.string.update_available_subtitle, cachedUpdate.tagName),
-                    style = MaterialTheme.typography.bodySmall.copy(fontSize = 13.sp),
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
-                )
-            }
-            Box(
-                modifier = Modifier
-                    .clip(RoundedCornerShape(8.dp))
-                    .background(MaterialTheme.colorScheme.primary)
-                    .padding(horizontal = 10.dp, vertical = 6.dp)
-            ) {
-                Text(
-                    text = stringResource(R.string.update),
-                    style = MaterialTheme.typography.labelSmall,
-                    color = MaterialTheme.colorScheme.onPrimary,
-                    fontWeight = FontWeight.Bold
-                )
-            }
-        }
-    }
-}
+
